@@ -9,11 +9,11 @@
       content="Pūrnam Shala — Alibag."
     />
 
-    <!-- Fonts (Figma: Platypi Medium, Inter Medium) -->
+    <!-- Fonts (Figma: Inter Medium) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=Platypi:wght@500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap"
       rel="stylesheet"
     />
 
@@ -35,23 +35,46 @@
         <div class="hero__overlay" aria-hidden="true"></div>
 
         <div class="hero__content">
-          <p class="hero__meta">
-            <span>Raigad, Maharashtra</span>
-            <span class="hero__dot" aria-hidden="true">•</span>
-            <a
-              class="hero__link"
-              href="mailto:purnam.foundation.alibag@gmail.com"
-              aria-label="Email Pūrnam Shala at purnam.foundation.alibag@gmail.com"
-            >
-            purnam.foundation.alibag@gmail.com
-            </a>
-          </p>
+          <div class="hero__intro">
+            <h1 class="hero__title" id="hero-title">
+              <img
+                class="hero__title-img"
+                src="./purnam-shala-title.svg"
+                alt="Pūrnam Shala"
+                width="545"
+                height="63"
+              />
+            </h1>
 
-          <h1 class="hero__title" id="hero-title">Pūrnam Shala</h1>
+            <p class="hero__desc">
+              Empowering tribal and rural communities with education and a holistic ecosystem of support.
+            </p>
+          </div>
 
-          <p class="hero__desc">
-            Empowering tribal and rural communities with education and a holistic ecosystem of support.
-          </p>
+          <ul class="hero__contact" aria-label="Contact">
+            <li class="hero__contact-item">
+              <img class="hero__contact-icon" src="./assets/icons/instagram.svg" alt="" width="24" height="24" />
+              <a
+                class="hero__link"
+                href="https://www.instagram.com/purnamshala/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Pūrnam Shala on Instagram (opens in a new tab)"
+              >purnamshala</a>
+            </li>
+            <li class="hero__contact-item">
+              <img class="hero__contact-icon" src="./assets/icons/mail.svg" alt="" width="24" height="24" />
+              <a
+                class="hero__link"
+                href="mailto:purnam.foundation.alibag@gmail.com"
+                aria-label="Email Pūrnam Shala at purnam.foundation.alibag@gmail.com"
+              >purnam.foundation.alibag@gmail.com</a>
+            </li>
+            <li class="hero__contact-item">
+              <img class="hero__contact-icon" src="./assets/icons/location.svg" alt="" width="24" height="24" />
+              <span>Raigad, Maharashtra</span>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
